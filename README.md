@@ -1,0 +1,1 @@
+Chrome Extension for Time Tracking and Productivity Analytics developed using HTML, CSS, JavaScript, Node.js, and Express.js. The extension tracks website usage, stores analytics data, classifies productive and unproductive websites, and displays productivity reports through a dashboard.
